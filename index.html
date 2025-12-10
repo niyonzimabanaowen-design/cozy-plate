@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>The Cozy Plate — Interactive Experience</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header">
+    <div class="container nav">
+      <h1 class="logo">The Cozy Plate</h1>
+      <button id="theme-toggle" aria-pressed="false" class="btn small">Dark Mode</button>
+    </div>
+  </header>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero">
+    <div class="container hero-content">
+      <h2>Fresh, Warm & Interactive</h2>
+      <p>Your digital restaurant experience — now upgraded.</p>
+      <button id="insp-btn" class="btn large">Inspire Me</button>
+      <p id="insp-text" class="hero-insp"></p>
+    </div>
+  </section>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <main class="container">
+
+    <!-- ========== INTERACTIVE GRID ========== -->
+    <div class="grid">
+
+      <!-- CONTACT FORM -->
+      <section class="card">
+        <h3>Contact Us</h3>
+        <form id="contact-form" novalidate>
+          <label>Name</label>
+          <input id="name" type="text" required>
+
+          <label>Email</label>
+          <input id="email" type="email" required>
+
+          <label>Message</label>
+          <textarea id="message" rows="4" minlength="10" required></textarea>
+
+          <div class="form-actions">
+            <button type="submit" class="btn">Send</button>
+            <button type="button" id="reset-btn" class="btn outline">Reset</button>
+          </div>
+
+          <p id="form-feedback" class="form-feedback" aria-live="polite"></p>
+        </form>
+      </section>
+
+      <!-- IMAGE SLIDER -->
+      <section class="card">
+        <h3>Gallery Slider</h3>
+        <div class="slider">
+          <img id="slider-img" src="image/Creamy Mushroom Pasta.jpg">
+          <img id="slider-img" src="image/Roasted Veggie Bowl.jpg">
+          <div class="slider-controls">
+            <button id="prev" class="btn small">◀</button>
+            <button id="next" class="btn small">▶</button>
+          </div>
+        </div>
+        <p class="muted">Auto slide every 4 seconds.</p>
+      </section>
+
+      <!-- TOOLS -->
+      <section class="card">
+        <h3>Tip Calculator</h3>
+        <label>Bill Amount (RWF)</label>
+        <input id="bill" type="number" placeholder="e.g. 15000">
+
+        <label>Tip %</label>
+        <input id="tip" type="number" value="10">
+
+        <button id="calc" class="btn">Calculate</button>
+        <p id="tip-result" class="muted"></p>
+      </section>
+
+      <section class="card">
+        <h3>Extra Info Toggle</h3>
+        <button id="toggle-info" class="btn">Show More</button>
+
+        <div id="extra-info" class="hidden toggle-box">
+          <p>This hidden section shows how content can be dynamically revealed.</p>
+        </div>
+      </section>
+
+    </div>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer container">
+    <p>© 2025 The Cozy Plate — Interactive Demo Website</p>
+    <p id="timestamp" class="muted small"></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
